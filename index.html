@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title> Calculadora De Churrasco </title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <section class="sessao">
+            <h3> Calculadora De Churrasco </h3>
+            <div class="form-churrasco">
+            <label>Quantidade De Pessoas</label>
+            <input type="number" value="0" min="0" id="qtdepessoas">
+            </div>
+            <button onclick="calcular()">Calcular Total</button>
+            <div id="result" class="resultado">
+                Sera necessario = 0kg
+            </div>
+        </section>
+        <script>
+            function calcular() {
+            let qtdepessoas = Number(document.getElementById("qtdepessoas").value);
+            let resultado = qtdepessoas * 0.4;
+            document.getElementById("result").innerText = 
+            "Sera necessario comprar = " + resultado + " kg de carne ";
+            }
+        </script>
+    </body>
+</html>
